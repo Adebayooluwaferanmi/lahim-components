@@ -14,13 +14,12 @@ describe('Navbar', () => {
         navItems={[
           {
             type: 'icon',
-            src:
-              'https://raw.githubusercontent.com/HospitalRun/hospitalrun.github.io/master/favicon.png',
+            src: '/logo.png',
             onClick,
           },
           {
             type: 'header',
-            label: 'HospitalRun',
+            label: 'LaHIM',
             onClick,
           },
           {

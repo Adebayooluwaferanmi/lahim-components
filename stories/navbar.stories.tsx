@@ -30,7 +30,7 @@ storiesOf('Navbar', module)
         },
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
@@ -76,7 +76,7 @@ storiesOf('Navbar', module)
         },
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
@@ -139,7 +139,7 @@ storiesOf('Navbar', module)
         },
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
@@ -328,7 +328,7 @@ storiesOf('Navbar', module)
         },
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
@@ -343,7 +343,7 @@ storiesOf('Navbar', module)
       navItems={[
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
@@ -399,7 +399,7 @@ storiesOf('Navbar', module)
         },
         {
           type: 'header',
-          label: 'HospitalRun',
+          label: 'LaHIM',
           onClick: () => {
             Toast('success', 'Header clicked!!', 'Success')
           },
